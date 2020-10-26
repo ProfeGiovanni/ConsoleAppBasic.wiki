@@ -1,5 +1,3 @@
-# Instructions to create the .NET Core base app on Visual Code 
-
 The following instructions are to create a new .NetCore layered Solution; it works on Linux bash or Windows cmd. Remember, the .NET Core CLI must be install on your system.
 Feel free to change the folder, solution and projects name; the most important thing, follow the N-Tier conventions learned on the course.
 
